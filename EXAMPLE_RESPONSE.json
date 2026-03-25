@@ -1,0 +1,31 @@
+{
+  "idea": "AI Tools for Small Business",
+  "product": {
+    "name": "AI Tools Pro",
+    "description": "Complete AI Tools Pro platform for early adopters. Automate your workflows, save time, scale faster.",
+    "price": "$29/month",
+    "features": [
+      "🚀 One-click deployment",
+      "📊 Real-time analytics",
+      "🔒 Enterprise security",
+      "⚡ Lightning-fast performance",
+      "🤖 AI-powered automation"
+    ]
+  },
+  "payment": {
+    "link": "https://buy.stripe.com/test_8mJvgiBJ9nJ87Q4d8",
+    "status": "ready_for_approval"
+  },
+  "content": [
+    "🚀 Just launched AI Tools Pro! We're automating AI tools for businesses. Early access available now. Comment 'AI' to get started!",
+    "Tired of manual workflows? AI Tools Pro does the heavy lifting. Save 10+ hours/week. Limited spots available. DM for access!",
+    "Before: Spending hours on tasks. After: AI Tools Pro handles it all. 95% faster. Zero setup. Try free today!"
+  ],
+  "landing_page": {
+    "headline": "Start Using AI Tools Pro Today!",
+    "subheadline": "Join 500+ businesses already saving time and money with AI Tools Pro",
+    "body": "Stop wasting time on manual tasks. AI Tools Pro handles everything for you. Join thousands of happy customers.",
+    "cta": "Get Started - $29/month"
+  },
+  "generated_at": "2024-01-15T10:30:45.123456"
+}

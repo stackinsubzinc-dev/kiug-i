@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: filthy-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - STRIPE_API_KEY=sk_test_mock_key
+      - OPENAI_API_KEY=
+    volumes:
+      - ./backend:/app
+    command: python main.py
+    networks:
+      - filthy-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: filthy-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - filthy-network
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+
+networks:
+  filthy-network:
+    driver: bridge
+
+volumes:
+  backend_data:
+  frontend_data:
